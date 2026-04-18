@@ -1,0 +1,556 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{6b3ee9b3-4764-42a2-9530-69cd319d380c}</ProjectGuid>
+        <MainSource>AQUISI_XP.dpr</MainSource>
+        <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+        <DCC_DCCCompiler>DCC32</DCC_DCCCompiler>
+        <DCC_DependencyCheckOutputName>AQUISI_XP.exe</DCC_DependencyCheckOutputName>
+        <ProjectVersion>19.4</ProjectVersion>
+        <Config Condition="'$(Config)'==''">Debug</Config>
+        <FrameworkType>VCL</FrameworkType>
+        <Base>True</Base>
+        <Platform Condition="'$(Platform)'==''">Win32</Platform>
+        <TargetedPlatforms>1</TargetedPlatforms>
+        <AppType>Application</AppType>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Base' or '$(Base)'!=''">
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win32' and '$(Base)'=='true') or '$(Base_Win32)'!=''">
+        <Base_Win32>true</Base_Win32>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win64' and '$(Base)'=='true') or '$(Base_Win64)'!=''">
+        <Base_Win64>true</Base_Win64>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Release' or '$(Cfg_1)'!=''">
+        <Cfg_1>true</Cfg_1>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Debug' or '$(Cfg_2)'!=''">
+        <Cfg_2>true</Cfg_2>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win32' and '$(Cfg_2)'=='true') or '$(Cfg_2_Win32)'!=''">
+        <Cfg_2_Win32>true</Cfg_2_Win32>
+        <CfgParent>Cfg_2</CfgParent>
+        <Cfg_2>true</Cfg_2>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base)'!=''">
+        <DCC_Namespace>Vcl;Vcl.Imaging;Vcl.Touch;Vcl.Samples;Vcl.Shell;System;Xml;Data;Datasnap;Web;Soap;Winapi;$(DCC_Namespace)</DCC_Namespace>
+        <VerInfo_Keys>CompanyName=;FileDescription=;FileVersion=1.0.0.0;InternalName=;LegalCopyright=;LegalTrademarks=;OriginalFilename=;ProductName=;ProductVersion=1.0.0.0;Comments=</VerInfo_Keys>
+        <VerInfo_Locale>1046</VerInfo_Locale>
+        <DCC_PentiumSafeDivide>true</DCC_PentiumSafeDivide>
+        <DCC_Alignment>0</DCC_Alignment>
+        <DCC_Optimize>false</DCC_Optimize>
+        <DCC_RangeChecking>true</DCC_RangeChecking>
+        <DCC_IntegerOverflowCheck>true</DCC_IntegerOverflowCheck>
+        <DCC_IOChecking>false</DCC_IOChecking>
+        <DCC_DependencyCheckOutputName>AQUISI_XP.exe</DCC_DependencyCheckOutputName>
+        <DCC_UsePackage>vclx;vcl;vclimg;dbrtl;Rave77VCL;bdertl;rtl;vclactnband;vcldb;vcldbx;vcltouch;xmlrtl;dsnap;dsnapcon;TeeUI;TeeDB;Tee;vclib;ibxpress;adortl;IndyCore;IndySystem;IndyProtocols;inet;intrawebdb_100_140;Intraweb_100_140;VclSmp;vclie;inetdb;webdsnap;websnap;inetdbbde;inetdbxpress;soaprtl;vclribbon;DbxCommonDriver;DbxClientDriver;DBXInterBaseDriver;DBXMySQLDriver;dbexpress;dbxcds;Spectra;CPortLib12;$(DCC_UsePackage)</DCC_UsePackage>
+        <SanitizedProjectName>AQUISI_XP</SanitizedProjectName>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base_Win32)'!=''">
+        <Debugger_DebugSourcePath>C:\WORK\Projetos Novos\rpc_xp_HBM\sw.pas\analise\;C:\WORK\Projetos_Delphi\RPC_New\sw.pas\analise\;$(Debugger_DebugSourcePath)</Debugger_DebugSourcePath>
+        <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
+        <VerInfo_Locale>1033</VerInfo_Locale>
+        <Manifest_File>$(BDS)\bin\default_app.manifest</Manifest_File>
+        <DCC_Namespace>System.Win;Data.Win;Datasnap.Win;Web.Win;Soap.Win;Xml.Win;Bde;$(DCC_Namespace)</DCC_Namespace>
+        <Icon_MainIcon>AQUISI_XP_Icon.ico</Icon_MainIcon>
+        <AppEnableRuntimeThemes>true</AppEnableRuntimeThemes>
+        <UWP_DelphiLogo44>$(BDS)\bin\Artwork\Windows\UWP\delphi_UwpDefault_44.png</UWP_DelphiLogo44>
+        <UWP_DelphiLogo150>$(BDS)\bin\Artwork\Windows\UWP\delphi_UwpDefault_150.png</UWP_DelphiLogo150>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base_Win64)'!=''">
+        <Icon_MainIcon>AQUISI_XP_Icon.ico</Icon_MainIcon>
+        <UWP_DelphiLogo44>$(BDS)\bin\Artwork\Windows\UWP\delphi_UwpDefault_44.png</UWP_DelphiLogo44>
+        <UWP_DelphiLogo150>$(BDS)\bin\Artwork\Windows\UWP\delphi_UwpDefault_150.png</UWP_DelphiLogo150>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_1)'!=''">
+        <Version>7.0</Version>
+        <DCC_Alignment>1</DCC_Alignment>
+        <DCC_DebugInformation>0</DCC_DebugInformation>
+        <DCC_IOChecking>False</DCC_IOChecking>
+        <DCC_WriteableConstants>True</DCC_WriteableConstants>
+        <DCC_LocalDebugSymbols>False</DCC_LocalDebugSymbols>
+        <DCC_Optimize>False</DCC_Optimize>
+        <DCC_IntegerOverflowCheck>True</DCC_IntegerOverflowCheck>
+        <DCC_RangeChecking>True</DCC_RangeChecking>
+        <DCC_PentiumSafeDivide>True</DCC_PentiumSafeDivide>
+        <DCC_SymbolReferenceInfo>0</DCC_SymbolReferenceInfo>
+        <DCC_UnitSearchPath>C:\WORK\Projetos_Delphi\Elementos Extras;$(DCC_UnitSearchPath)</DCC_UnitSearchPath>
+        <DCC_ResourcePath>C:\WORK\Projetos_Delphi\Elementos Extras;$(DCC_ResourcePath)</DCC_ResourcePath>
+        <DCC_ObjPath>C:\WORK\Projetos_Delphi\Elementos Extras;$(DCC_ObjPath)</DCC_ObjPath>
+        <DCC_IncludePath>C:\WORK\Projetos_Delphi\Elementos Extras;$(DCC_IncludePath)</DCC_IncludePath>
+        <DCC_Define>RELEASE;$(DCC_Define)</DCC_Define>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_2)'!=''">
+        <Version>7.0</Version>
+        <DCC_Alignment>1</DCC_Alignment>
+        <DCC_IOChecking>False</DCC_IOChecking>
+        <DCC_WriteableConstants>True</DCC_WriteableConstants>
+        <DCC_Optimize>False</DCC_Optimize>
+        <DCC_IntegerOverflowCheck>True</DCC_IntegerOverflowCheck>
+        <DCC_RangeChecking>True</DCC_RangeChecking>
+        <DCC_PentiumSafeDivide>True</DCC_PentiumSafeDivide>
+        <DCC_UnitSearchPath>C:\WORK\Projetos_Delphi\Elementos Extras;$(DCC_UnitSearchPath)</DCC_UnitSearchPath>
+        <DCC_ResourcePath>C:\WORK\Projetos_Delphi\Elementos Extras;$(DCC_ResourcePath)</DCC_ResourcePath>
+        <DCC_ObjPath>C:\WORK\Projetos_Delphi\Elementos Extras;$(DCC_ObjPath)</DCC_ObjPath>
+        <DCC_IncludePath>C:\WORK\Projetos_Delphi\Elementos Extras;$(DCC_IncludePath)</DCC_IncludePath>
+        <DCC_Define>DEBUG;$(DCC_Define)</DCC_Define>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_2_Win32)'!=''">
+        <BT_BuildType>Debug</BT_BuildType>
+        <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
+        <VerInfo_Locale>1033</VerInfo_Locale>
+        <AppEnableRuntimeThemes>true</AppEnableRuntimeThemes>
+        <AppDPIAwarenessMode>none</AppDPIAwarenessMode>
+    </PropertyGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Delphi.Personality.12</Borland.Personality>
+        <Borland.ProjectType>VCLApplication</Borland.ProjectType>
+        <BorlandProject>
+            <Delphi.Personality>
+                <Parameters>
+                    <Parameters Name="DebugSourceDirs">C:\WORK\Projetos Novos\rpc_xp_HBM\sw.pas\analise\;C:\WORK\Projetos_Delphi\RPC_New\sw.pas\analise\</Parameters>
+                    <Parameters Name="UseLauncher">False</Parameters>
+                    <Parameters Name="LoadAllSymbols">True</Parameters>
+                    <Parameters Name="LoadUnspecifiedSymbols">False</Parameters>
+                </Parameters>
+                <Language>
+                    <Language Name="ProjectLang">$00000416</Language>
+                </Language>
+                <VersionInfo>
+                    <VersionInfo Name="IncludeVerInfo">False</VersionInfo>
+                    <VersionInfo Name="AutoIncBuild">False</VersionInfo>
+                    <VersionInfo Name="MajorVer">1</VersionInfo>
+                    <VersionInfo Name="MinorVer">0</VersionInfo>
+                    <VersionInfo Name="Release">0</VersionInfo>
+                    <VersionInfo Name="Build">0</VersionInfo>
+                    <VersionInfo Name="Debug">False</VersionInfo>
+                    <VersionInfo Name="PreRelease">False</VersionInfo>
+                    <VersionInfo Name="Special">False</VersionInfo>
+                    <VersionInfo Name="Private">False</VersionInfo>
+                    <VersionInfo Name="DLL">False</VersionInfo>
+                    <VersionInfo Name="Locale">1046</VersionInfo>
+                    <VersionInfo Name="CodePage">1252</VersionInfo>
+                </VersionInfo>
+                <VersionInfoKeys>
+                    <VersionInfoKeys Name="CompanyName"/>
+                    <VersionInfoKeys Name="FileDescription"/>
+                    <VersionInfoKeys Name="FileVersion">1.0.0.0</VersionInfoKeys>
+                    <VersionInfoKeys Name="InternalName"/>
+                    <VersionInfoKeys Name="LegalCopyright"/>
+                    <VersionInfoKeys Name="LegalTrademarks"/>
+                    <VersionInfoKeys Name="OriginalFilename"/>
+                    <VersionInfoKeys Name="ProductName"/>
+                    <VersionInfoKeys Name="ProductVersion">1.0.0.0</VersionInfoKeys>
+                    <VersionInfoKeys Name="Comments"/>
+                </VersionInfoKeys>
+                <Source>
+                    <Source Name="MainSource">AQUISI_XP.dpr</Source>
+                </Source>
+                <Excluded_Packages>
+                    <Excluded_Packages Name="$(BDSBIN)\dcloffice2k280.bpl">Microsoft Office 2000 Sample Automation Server Wrapper Components</Excluded_Packages>
+                    <Excluded_Packages Name="$(BDSBIN)\dclofficexp280.bpl">Microsoft Office XP Sample Automation Server Wrapper Components</Excluded_Packages>
+                </Excluded_Packages>
+            </Delphi.Personality>
+            <Platforms>
+                <Platform value="Win32">True</Platform>
+                <Platform value="Win64">False</Platform>
+            </Platforms>
+        </BorlandProject>
+        <ProjectFileVersion>12</ProjectFileVersion>
+    </ProjectExtensions>
+    <ItemGroup>
+        <DelphiCompile Include="$(MainSource)">
+            <MainSource>MainSource</MainSource>
+        </DelphiCompile>
+        <DCCReference Include="menu_principal.pas">
+            <Form>MainForm</Form>
+        </DCCReference>
+        <DCCReference Include="rotinas_basicas\structure.pas"/>
+        <DCCReference Include="rotinas_basicas\file_io.pas"/>
+        <DCCReference Include="rotinas_basicas\dialogos_uteis.pas">
+            <Form>DialogoUtil</Form>
+        </DCCReference>
+        <DCCReference Include="rotinas_basicas\Rotinas_Uteis.pas"/>
+        <DCCReference Include="utilitarios\Parametros_geracao_regular.pas">
+            <Form>ParametrosGeracaoRegular</Form>
+        </DCCReference>
+        <DCCReference Include="configuracao\configurar_Frequencia.pas">
+            <Form>Frequencia_Teste</Form>
+        </DCCReference>
+        <DCCReference Include="graficos\Janela_grafico.pas">
+            <Form>MDIChild</Form>
+        </DCCReference>
+        <DCCReference Include="graficos\grafico_configurar.pas">
+            <Form>Configurar_Grafico</Form>
+        </DCCReference>
+        <DCCReference Include="graficos\Graficos_cores.pas">
+            <Form>CoresTracados</Form>
+        </DCCReference>
+        <DCCReference Include="graficos\Grafico_Grade.pas">
+            <Form>Config_Grade</Form>
+        </DCCReference>
+        <DCCReference Include="graficos\Grafico_escalas.pas">
+            <Form>ConfigurarEscalas</Form>
+        </DCCReference>
+        <DCCReference Include="graficos\Grafico_Parametros.pas">
+            <Form>ParametrosGerais</Form>
+        </DCCReference>
+        <DCCReference Include="graficos\grafico_preparar_FTransf.pas">
+            <Form>Configurar_grafico_FTrans</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Thread_Controle.pas">
+            <Form>ThreadControle</Form>
+        </DCCReference>
+        <DCCReference Include="rotinas_basicas\Mathematic_FFT.pas"/>
+        <DCCReference Include="analise\Preparar_Ordem.pas">
+            <Form>PrepararOrdem</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Preparar_CRO.pas">
+            <Form>PrepararCRO</Form>
+        </DCCReference>
+        <DCCReference Include="analise\preparar_estat.pas">
+            <Form>PrepararEstatisticas</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Preparar_TimeLevel.pas">
+            <Form>PrepararTimeLevel</Form>
+        </DCCReference>
+        <DCCReference Include="analise\TLevel_Numerico.pas">
+            <Form>LevelNumerico</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Preparar_Rainflow.pas">
+            <Form>PrepararRainflow</Form>
+        </DCCReference>
+        <DCCReference Include="graficos\Escalas_Histogramas.pas">
+            <Form>ConfigurarEscalasHistogramas</Form>
+        </DCCReference>
+        <DCCReference Include="rotinas_extras\About.pas">
+            <Form>AboutBox</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Estat_numerico.pas">
+            <Form>EstatNumerico</Form>
+        </DCCReference>
+        <DCCReference Include="rotinas_impressao\Ddhsizer.pas"/>
+        <DCCReference Include="rotinas_impressao\imagem_imprimir.pas">
+            <Form>ImagemImprimir</Form>
+        </DCCReference>
+        <DCCReference Include="rotinas_impressao\form_configurar_impr.pas">
+            <Form>Configurar_imprimir</Form>
+        </DCCReference>
+        <DCCReference Include="manipulacao\Preparar_Atraso_Canais.pas">
+            <Form>PrepararAtrasarCanais</Form>
+        </DCCReference>
+        <DCCReference Include="rotinas_extras\ParametrosFreq.pas">
+            <Form>ParametrosArquivoFreq</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Preparar_Multi_Rainflow.pas">
+            <Form>PrepararMultiRainflow</Form>
+        </DCCReference>
+        <DCCReference Include="manipulacao\Selecionar_Canais.pas">
+            <Form>SelecionarCanais</Form>
+        </DCCReference>
+        <DCCReference Include="manipulacao\Preparar_Retificar_Canais.pas">
+            <Form>PrepararRetificarCanais</Form>
+        </DCCReference>
+        <DCCReference Include="manipulacao\Preparar_integracao.pas">
+            <Form>PrepararIntegracao</Form>
+        </DCCReference>
+        <DCCReference Include="manipulacao\Preparar_derivacao.pas">
+            <Form>PrepararDerivacao</Form>
+        </DCCReference>
+        <DCCReference Include="utilitarios\Preparar_geracao_regular.pas">
+            <Form>PrepararGeracaoRegular</Form>
+        </DCCReference>
+        <DCCReference Include="manipulacao\Preparar_remover_media.pas">
+            <Form>PrepararRemoverMedia</Form>
+        </DCCReference>
+        <DCCReference Include="manipulacao\Sel_Range_blocos.pas">
+            <Form>SelRangeBlocos</Form>
+        </DCCReference>
+        <DCCReference Include="manipulacao\Sel_Range_criterio.pas">
+            <Form>SelCriterio</Form>
+        </DCCReference>
+        <DCCReference Include="manipulacao\Preparar_remover_Blocos.pas">
+            <Form>PrepararRemoverBlocos</Form>
+        </DCCReference>
+        <DCCReference Include="utilitarios\Converter_Arquivos01.pas">
+            <Form>PrepararConverterArquivos</Form>
+        </DCCReference>
+        <DCCReference Include="outros_conversores\Executar_Conversao_io.pas"/>
+        <DCCReference Include="manipulacao\preparar_Roseta.pas">
+            <Form>PrepararRoseta</Form>
+        </DCCReference>
+        <DCCReference Include="manipulacao\Montar_filtro_Digital.pas">
+            <Form>PrepararFiltro</Form>
+        </DCCReference>
+        <DCCReference Include="rotinas_basicas\filtro_digital.pas"/>
+        <DCCReference Include="manipulacao\Preparar_Combinar_Escalar.pas">
+            <Form>CombinarEscalarSinais</Form>
+        </DCCReference>
+        <DCCReference Include="manipulacao\Preparar_filtro_Digital.pas">
+            <Form>PrepararFiltroDigital</Form>
+        </DCCReference>
+        <DCCReference Include="iteracao\RPC_Geracao_Aleatoria.pas">
+            <Form>RPCGeracaoAleatoria</Form>
+        </DCCReference>
+        <DCCReference Include="iteracao\Definir_espectro.pas">
+            <Form>DefinirEspectro</Form>
+        </DCCReference>
+        <DCCReference Include="iteracao\RPC_Eliminar_Bandas.pas">
+            <Form>RPCEliminarBandas</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Thread_Calculo.pas"/>
+        <DCCReference Include="graficos\Tipo_Escalas.pas">
+            <Form>TipoEscalas</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Estat_Resumo.pas">
+            <Form>EstatResumo</Form>
+        </DCCReference>
+        <DCCReference Include="hardware\Rack_basicas.pas"/>
+        <DCCReference Include="aquisicao\Preparar_Teste.pas">
+            <Form>PrepararTeste</Form>
+        </DCCReference>
+        <DCCReference Include="aquisicao\Janela_Aquisicao.pas">
+            <Form>JanelaAquisicao</Form>
+        </DCCReference>
+        <DCCReference Include="graficos\Grafico_Rotinas.pas"/>
+        <DCCReference Include="manipulacao\Preparar_remover_Tempo.pas">
+            <Form>PrepararRemoverTempo</Form>
+        </DCCReference>
+        <DCCReference Include="analise\fat2mat_01.pas">
+            <Form>Fat2MatChild</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Calculo_Rainflow.pas">
+            <Form>CalculoRainflow</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Fat2Mat_02.pas"/>
+        <DCCReference Include="analise\fat2mat_basicas.pas"/>
+        <DCCReference Include="analise\Definir_Fator_Kt_Kt.pas">
+            <Form>DefinirFatorKtKf</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Fat2Mat_2d.pas">
+            <Form>Fat2Mat2D</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Fat2Mat_Kf_Vida.pas">
+            <Form>PrepararKfVida</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Fat2Mat_Kt_Vida.pas">
+            <Form>PrepararKtVida</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Preparar_CRO_FTR.pas">
+            <Form>PrepararCRO_FTR</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Fat2Mat_Prep_impressao.pas">
+            <Form>Fat2MatPrepararImpressao</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Fat2Mat_elemento_sig.pas">
+            <Form>SelecionarElementoSig</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Fat2Mat_elemento_def.pas">
+            <Form>SelecionarElementoDef</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Fat2Mat_cores.pas">
+            <Form>Fat2MatCores</Form>
+        </DCCReference>
+        <DCCReference Include="chave\Spromeps.pas"/>
+        <DCCReference Include="chave\Check_SSD.pas"/>
+        <DCCReference Include="analise\Fat2Mat_Resumo.pas">
+            <Form>Fat2MatResumo</Form>
+        </DCCReference>
+        <DCCReference Include="outros_conversores\Outros_Conversores.pas">
+            <Form>OutrosConversores</Form>
+        </DCCReference>
+        <DCCReference Include="outros_conversores\acessar_dados.pas">
+            <Form>AcessarDados</Form>
+        </DCCReference>
+        <DCCReference Include="outros_conversores\Remover_Arquivos.pas">
+            <Form>RemoverArquivos</Form>
+        </DCCReference>
+        <DCCReference Include="outros_conversores\Estrutura_Conversores.pas"/>
+        <DCCReference Include="Janela_Inicial.pas">
+            <Form>JanelaInicial</Form>
+        </DCCReference>
+        <DCCReference Include="graficos\Selecionar_Canal_Lista.pas">
+            <Form>SelecionarCanalLista1</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Fat2Mat_Prep_Imp_resumo.pas">
+            <Form>PrepararImpressaoResumo</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Fat2Mat_sel_elem_lib.pas">
+            <Form>Selecionar_Elem_Calculo</Form>
+        </DCCReference>
+        <DCCReference Include="aquisicao\Confirmar_Descricao.pas">
+            <Form>ConfirmarDescricao</Form>
+        </DCCReference>
+        <DCCReference Include="configuracao\Configurar_AD0.pas">
+            <Form>ConfigurarAD1</Form>
+        </DCCReference>
+        <DCCReference Include="configuracao\Serial_ST9000.pas">
+            <Form>SerialST9000</Form>
+        </DCCReference>
+        <DCCReference Include="configuracao\Serial_def.pas"/>
+        <DCCReference Include="configuracao\Serial_IO.pas">
+            <Form>SerialIO</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Selecionar_Diretorio.pas">
+            <Form>SelecionarDiretorio</Form>
+        </DCCReference>
+        <DCCReference Include="graficos\Layout.pas">
+            <Form>Def_Layout</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Preparar_COH.pas">
+            <Form>PrepararCoerencia</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Preparar_COH_FT_Canais.pas">
+            <Form>PrepararCoerenciaFTCanais</Form>
+        </DCCReference>
+        <DCCReference Include="configuracao\Checar_EscalaST9000.pas">
+            <Form>ChecarEscala</Form>
+        </DCCReference>
+        <DCCReference Include="configuracao\Tipo_Ativo_Global.pas">
+            <Form>TipoAtivoGlobal</Form>
+        </DCCReference>
+        <DCCReference Include="utilitarios\Alterar_senha.pas">
+            <Form>AlterarSenha</Form>
+        </DCCReference>
+        <DCCReference Include="utilitarios\Senha.pas">
+            <Form>Senha1</Form>
+        </DCCReference>
+        <DCCReference Include="manipulacao\Combinar_Canais.pas">
+            <Form>CombinarCanais</Form>
+        </DCCReference>
+        <DCCReference Include="aquisicao\Configurar_Escalas_Graficos.pas">
+            <Form>ConfigurarEscalasGraficos</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Matriz_distribuicao.pas">
+            <Form>MatrizDistribuicao</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Preparar_ASD.pas">
+            <Form>PrepararASD</Form>
+        </DCCReference>
+        <DCCReference Include="manipulacao\Concatenar_Arquivos.pas">
+            <Form>ConcatenarArquivos</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Multi_Roseta.pas">
+            <Form>Form2</Form>
+        </DCCReference>
+        <DCCReference Include="graficos\Regiao_Excluir.pas">
+            <Form>RegiaoExcluir</Form>
+        </DCCReference>
+        <DCCReference Include="iteracao\RPC_calculo.pas">
+            <Form>RPCCalculo</Form>
+        </DCCReference>
+        <DCCReference Include="iteracao\RPC_Preparar_Durabilidade.pas">
+            <Form>PrepararDurabilidade</Form>
+        </DCCReference>
+        <DCCReference Include="iteracao\RPC_Sequencia_Iteracao.pas">
+            <Form>SequenciaIteracao</Form>
+        </DCCReference>
+        <DCCReference Include="iteracao\RPC_Janela_display.pas">
+            <Form>RPCJanelaDisplay</Form>
+        </DCCReference>
+        <DCCReference Include="iteracao\RPC_Janela_RMS.pas">
+            <Form>RPCJanelaRMS</Form>
+        </DCCReference>
+        <DCCReference Include="iteracao\RPC_Janela_Verifica.pas">
+            <Form>RPCJanelaVerifica</Form>
+        </DCCReference>
+        <DCCReference Include="iteracao\RPC_RMS_Color.pas">
+            <Form>RPC_RMSColor</Form>
+        </DCCReference>
+        <DCCReference Include="aquisicao\FRF_Configurar_Graficos.pas">
+            <Form>FRFConfigurarGraficos</Form>
+        </DCCReference>
+        <DCCReference Include="rotinas_basicas\Mensagem_erro.pas">
+            <Form>mensagemerro</Form>
+        </DCCReference>
+        <DCCReference Include="iteracao\Selecionar_CanalAD.pas">
+            <Form>SelecionarCanalAD</Form>
+        </DCCReference>
+        <DCCReference Include="aquisicao\FRF_Grafico_rotinas.pas"/>
+        <DCCReference Include="HBM\HBM_Constantes.pas"/>
+        <DCCReference Include="HBM\HBM_Interface.pas">
+            <Form>InterfaceHBM</Form>
+        </DCCReference>
+        <DCCReference Include="manipulacao\Reamostrar_Arquivo.pas">
+            <Form>ReamostrarArquivo</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Fat2Mat_Remover_Frames.pas">
+            <Form>Fat2MatRemoverFrames</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Janela_Durabilidade.pas">
+            <Form>JanelaDurabilidade</Form>
+        </DCCReference>
+        <DCCReference Include="manipulacao\Modo_Tapper_Individual.pas">
+            <Form>ModoTapperIndividual</Form>
+        </DCCReference>
+        <DCCReference Include="hardware\Controle_Aquisicao.pas">
+            <Form>ControleAquisicao</Form>
+        </DCCReference>
+        <DCCReference Include="aquisicao\Janela_Rainflow.pas">
+            <Form>JanelaRainflow</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Preparar_Multi_Filtro.pas">
+            <Form>PrepararMultiFiltro</Form>
+        </DCCReference>
+        <DCCReference Include="rotinas_extras\ParametrosTempo.pas">
+            <Form>ParametrosArquivoTempo</Form>
+        </DCCReference>
+        <DCCReference Include="analise\conf_f_escala_bandas.pas">
+            <Form>ConfigurarFEscalaBandas</Form>
+        </DCCReference>
+        <DCCReference Include="analise\Preparar_Multi_Analise.pas">
+            <Form>PrepararMultiAnalise</Form>
+        </DCCReference>
+        <DCCReference Include="hardware\USB_Control.pas">
+            <Form>USBControl</Form>
+        </DCCReference>
+        <DCCReference Include="hardware\USB_Basic.pas"/>
+        <DCCReference Include="AQPC7\AQPC7_USB.pas"/>
+        <DCCReference Include="AQPC7\AQPC7_Basicas.pas">
+            <Form>AQPC7Basicas</Form>
+        </DCCReference>
+        <DCCReference Include="iteracao\RPC_Calcular_FRF.pas">
+            <Form>RPC_CalcularFRF</Form>
+        </DCCReference>
+        <DCCReference Include="iteracao\RPC_Preparar_Sistema.pas">
+            <Form>RPCPrepararSistema</Form>
+        </DCCReference>
+        <DCCReference Include="rotinas_impressao\conf_impressora.pas">
+            <Form>Configurar_impressora</Form>
+        </DCCReference>
+        <DCCReference Include="rotinas_impressao\config_margens.pas">
+            <Form>COnfigurar_imprimir_margens</Form>
+        </DCCReference>
+        <DCCReference Include="iteracao\RPC_Preparar_Teste.pas">
+            <Form>RPC_PrepararTeste</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="iteracao\RPC_Drive_Intermediario.pas">
+            <Form>RPCDriveIntermediario</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <BuildConfiguration Include="Base">
+            <Key>Base</Key>
+        </BuildConfiguration>
+        <BuildConfiguration Include="Release">
+            <Key>Cfg_1</Key>
+            <CfgParent>Base</CfgParent>
+        </BuildConfiguration>
+        <BuildConfiguration Include="Debug">
+            <Key>Cfg_2</Key>
+            <CfgParent>Base</CfgParent>
+        </BuildConfiguration>
+    </ItemGroup>
+    <Import Project="$(BDS)\Bin\CodeGear.Delphi.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Delphi.Targets')"/>
+    <Import Project="$(APPDATA)\Embarcadero\$(BDSAPPDATABASEDIR)\$(PRODUCTVERSION)\UserTools.proj" Condition="Exists('$(APPDATA)\Embarcadero\$(BDSAPPDATABASEDIR)\$(PRODUCTVERSION)\UserTools.proj')"/>
+</Project>

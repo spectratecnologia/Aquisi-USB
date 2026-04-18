@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2007/02/27 19:14:46.171.pas,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\analise\Preparar_Multi_Analise.pas=C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\analise\Preparar_Multi_Rainflow.pas</Transaction>
+    <Transaction>2007/02/27 19:14:46.171.dfm,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\analise\Preparar_Multi_Analise.dfm=C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\analise\Preparar_Multi_Rainflow.dfm</Transaction>
+    <Transaction>2007/03/13 14:28:35.622.pas,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\rotinas_extras\ParametrosTempo.pas=C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\rotinas_extras\ParametrosFreq.pas</Transaction>
+    <Transaction>2007/03/13 14:28:35.637.dfm,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\rotinas_extras\ParametrosTempo.dfm=C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\rotinas_extras\ParametrosFreq.dfm</Transaction>
+    <Transaction>2007/03/27 14:52:41.562.pas,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\analise\Preparar_Multi_Analise.pas=C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\analise\Preparar_Multi_Filtro.pas</Transaction>
+    <Transaction>2007/03/27 14:52:41.578.dfm,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\analise\Preparar_Multi_Analise.dfm=C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\analise\Preparar_Multi_Filtro.dfm</Transaction>
+  </Transactions>
+</BorlandProject>

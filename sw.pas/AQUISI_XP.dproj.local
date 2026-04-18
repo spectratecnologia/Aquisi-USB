@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2007/02/27 19:14:46.171.pas,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\analise\Preparar_Multi_Analise.pas=C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\analise\Preparar_Multi_Rainflow.pas</Transaction>
+    <Transaction>2007/02/27 19:14:46.171.dfm,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\analise\Preparar_Multi_Analise.dfm=C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\analise\Preparar_Multi_Rainflow.dfm</Transaction>
+    <Transaction>2007/03/13 14:28:35.622.pas,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\rotinas_extras\ParametrosTempo.pas=C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\rotinas_extras\ParametrosFreq.pas</Transaction>
+    <Transaction>2007/03/13 14:28:35.637.dfm,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\rotinas_extras\ParametrosTempo.dfm=C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\rotinas_extras\ParametrosFreq.dfm</Transaction>
+    <Transaction>2007/03/27 14:52:41.562.pas,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\analise\Preparar_Multi_Analise.pas=C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\analise\Preparar_Multi_Filtro.pas</Transaction>
+    <Transaction>2007/03/27 14:52:41.578.dfm,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\analise\Preparar_Multi_Analise.dfm=C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\analise\Preparar_Multi_Filtro.dfm</Transaction>
+    <Transaction>2008/04/08 15:56:23.708.pas,C:\work\Projetos_Delphi\rpc_xp_HBM\sw.pas\Unit1.pas=C:\work\Projetos_Delphi\rpc_xp_HBM\sw.pas\hardware\USB_Control.pas</Transaction>
+    <Transaction>2008/04/08 15:57:44.762.pas,C:\work\Projetos_Delphi\rpc_xp_HBM\sw.pas\hardware\USB_Control.pas=</Transaction>
+    <Transaction>2008/04/08 15:58:04.261.pas,C:\work\Projetos_Delphi\rpc_xp_HBM\sw.pas\Unit1.pas=C:\work\Projetos_Delphi\rpc_xp_HBM\sw.pas\hardware\USB_Control.pas</Transaction>
+    <Transaction>2008/04/08 15:58:04.261.dfm,C:\work\Projetos_Delphi\rpc_xp_HBM\sw.pas\Unit1.dfm=C:\work\Projetos_Delphi\rpc_xp_HBM\sw.pas\hardware\USB_Control.dfm</Transaction>
+    <Transaction>2009/10/20 15:22:45.645.pas,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\configuracao\configurar_teste.pas=C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\configuracao\configurar_Frequencia_RPC.pas</Transaction>
+    <Transaction>2009/10/20 15:22:45.646.dfm,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\configuracao\configurar_teste.dfm=C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\configuracao\configurar_Frequencia_RPC.dfm</Transaction>
+    <Transaction>2009/10/20 15:26:22.638.pas,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\configuracao\configurar_Frequencia_RPC.pas=C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\configuracao\configurar_Frequencia.pas</Transaction>
+    <Transaction>2009/10/20 15:26:22.638.dfm,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\configuracao\configurar_Frequencia_RPC.dfm=C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\configuracao\configurar_Frequencia.dfm</Transaction>
+    <Transaction>2009/10/27 16:02:12.737.pas,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\Unit1.pas=C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\iteracao\RPC_Executar_Teste.pas</Transaction>
+    <Transaction>2009/10/27 16:02:12.765.dfm,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\Unit1.dfm=C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\iteracao\RPC_Executar_Teste.dfm</Transaction>
+    <Transaction>2009/10/28 09:42:28.531.pas,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\iteracao\RPC_Executar_Teste.pas=</Transaction>
+    <Transaction>2009/10/28 09:42:28.531.dfm,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\iteracao\RPC_Executar_Teste.dfm=</Transaction>
+    <Transaction>2009/10/29 09:37:17.526.pas,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\Unit1.pas=</Transaction>
+    <Transaction>2009/10/29 09:37:17.568.dfm,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\Unit1.dfm=</Transaction>
+    <Transaction>2009/11/04 10:22:24.326.dfm,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\Unit1.dfm=C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\iteracao\RPC_Configurar_Param.dfm</Transaction>
+    <Transaction>2009/11/04 10:22:24.326.pas,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\Unit1.pas=C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\iteracao\RPC_Configurar_Param.pas</Transaction>
+    <Transaction>2009/11/04 10:23:18.711.pas,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\iteracao\RPC_Configurar_Param.pas=C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\iteracao\RPC_Preparar_Sistema.pas</Transaction>
+    <Transaction>2009/11/04 10:23:18.711.dfm,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\iteracao\RPC_Configurar_Param.dfm=C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\iteracao\RPC_Preparar_Sistema.dfm</Transaction>
+    <Transaction>2009/11/04 17:19:00.901.pas,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\configuracao\Configurar_ad_rpc.pas=</Transaction>
+    <Transaction>2009/11/04 17:19:00.901.dfm,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\configuracao\Configurar_ad_rpc.dfm=</Transaction>
+    <Transaction>2009/11/04 17:19:06.647.dfm,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\configuracao\Configurar_da.dfm=</Transaction>
+    <Transaction>2009/11/04 17:19:06.647.pas,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\configuracao\Configurar_da.pas=</Transaction>
+    <Transaction>2009/11/09 11:29:25.433.pas,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\iteracao\RPC_Medir_FRF.pas=</Transaction>
+    <Transaction>2009/11/09 11:29:25.470.dfm,C:\WORK\Projetos_Delphi\rpc_xp_HBM\sw.pas\iteracao\RPC_Medir_FRF.dfm=</Transaction>
+    <Transaction>2011/08/25 16:32:25.610.pas,C:\WORK\Projetos_Delphi\RPC_New\sw.pas\rotinas_impressao\config_margens.pas=</Transaction>
+    <Transaction>2011/08/25 16:32:25.611.dfm,C:\WORK\Projetos_Delphi\RPC_New\sw.pas\rotinas_impressao\config_margens.dfm=</Transaction>
+    <Transaction>2016/04/20 08:55:41.000.562,C:\WORK\Projetos_Delphi\RPC_New\sw.pas\iteracao\RPC_Preparar_Teste.pas=C:\WORK\Projetos_Delphi\RPC_New\sw.pas\iteracao\RPC_Calcular_FRF.pas</Transaction>
+    <Transaction>2016/04/20 08:55:41.000.562,C:\WORK\Projetos_Delphi\RPC_New\sw.pas\iteracao\RPC_Preparar_Teste.dfm=C:\WORK\Projetos_Delphi\RPC_New\sw.pas\iteracao\RPC_Calcular_FRF.dfm</Transaction>
+    <Transaction>2016/04/20 08:57:37.000.460,=C:\WORK\Projetos_Delphi\RPC_New\sw.pas\iteracao\RPC_Preparar_Teste.pas</Transaction>
+    <Transaction>2016/05/06 17:23:26.000.152,=C:\WORK\Projetos_Delphi\RPC_New\sw.pas\iteracao\RPC_Drive_Intermediario.pas</Transaction>
+  </Transactions>
+</BorlandProject>
